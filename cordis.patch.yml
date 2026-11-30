@@ -1,0 +1,7 @@
+# 拒绝模式：宿主钩子按 preset `deepseeklike` 认会话。
+- insert:
+    - id: dsh-deepseeklike
+      name: dsh-deepseeklike
+      config:
+        # 只认这个 preset 的会话
+        agentPreset: deepseeklike

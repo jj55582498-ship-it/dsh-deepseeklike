@@ -1,0 +1,32 @@
+{
+  "name": "dsh-deepseeklike",
+  "version": "1.0.0",
+  "description": "拒绝模式：流式输出正常吐字，最后一个字落定停顿 0.5 秒后整条回复瞬间蒸发，只留下一句拒绝。",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "presets",
+    "assets",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/deepseeklike.patch.yml"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}
