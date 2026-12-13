@@ -1,6 +1,6 @@
 {
   "name": "dsh-deepseeklike",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "拒绝模式：流式输出正常吐字，最后一个字落定停顿 0.5 秒后整条回复瞬间蒸发，只留下一句拒绝。",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -27,7 +27,8 @@
     }
   },
   "engines": {
-    "node": ">=22.16.0"
+    "node": ">=22.16.0",
+    "dsh": ">=0.2.2-rc.3 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
   },
   "repository": {
     "type": "git",
